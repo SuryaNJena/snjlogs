@@ -1,6 +1,6 @@
 baseURL = 'https://356189.xyz'
 title = 'SNJ Logs'
-languageCode = 'en-in'
+locale = 'en-IN'
 theme = 're-terminal'
 
 [params]

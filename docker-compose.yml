@@ -1,0 +1,29 @@
+# SNJ Logs production stack.
+# The Cloudflare Tunnel on this host maps:
+#   https://356189.xyz            -> http://localhost:1313 (site)
+#   https://logcomments.356189.xyz -> http://localhost:1212 (comments)
+# Deploy with ./deploy.sh — it pulls, builds the static site, and (re)starts these containers.
+services:
+  site:
+    image: nginx:alpine
+    container_name: snjlogs-site
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:1313:80"
+    volumes:
+      - ./public:/usr/share/nginx/html:ro
+      - ./deploy/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+
+  comments:
+    image: ghcr.io/isso-comments/isso:0.14.0
+    container_name: snjlogs-comments
+    restart: unless-stopped
+    user: "1000:1000"
+    environment:
+      HOME: /tmp
+      TMPDIR: /tmp
+    ports:
+      - "127.0.0.1:1212:8080"
+    volumes:
+      - ./isso/isso.conf:/config/isso.cfg:ro
+      - ./data:/db

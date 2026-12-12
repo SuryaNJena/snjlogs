@@ -30,3 +30,9 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Runtime comment database (Docker volume)
+/data/
+
+# Local Isso virtualenv
+/isso/venv/
