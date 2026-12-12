@@ -1,0 +1,14 @@
+{{- $description := .Description | default (.Summary | plainify | truncate 140) -}}
+<article class="project-card">
+  <h3 class="project-card__title">
+    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+  </h3>
+  {{- with $description }}
+    <p class="project-card__desc">{{ . }}</p>
+  {{- end }}
+  {{- with .Params.tags }}
+    <div class="project-card__tags">
+      {{- range . }}<span>#{{ . }}</span>{{ end -}}
+    </div>
+  {{- end }}
+</article>

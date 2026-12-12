@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Nextjs on SNJ Logs</title><link>https://356189.xyz/tags/nextjs/</link><description>Recent content in Nextjs on SNJ Logs</description><generator>Hugo -- gohugo.io</generator><language>en-IN</language><managingEditor>suryanj@proton.me (SNJ)</managingEditor><webMaster>suryanj@proton.me (SNJ)</webMaster><lastBuildDate>Sat, 04 Jan 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://356189.xyz/tags/nextjs/index.xml" rel="self" type="application/rss+xml"/><item><title>Odisha power outage dashboard</title><link>https://356189.xyz/projects/odisha-power-outage-dashboard/</link><pubDate>Sat, 04 Jan 2025 00:00:00 +0000</pubDate><author>suryanj@proton.me (SNJ)</author><guid>https://356189.xyz/projects/odisha-power-outage-dashboard/</guid><description>&lt;p&gt;The Odisha dashboard maps planned and ongoing power outages district by
+district. Alongside the official feed, people can report an outage from their
+locality, and those reports feed a near-real-time view of what is actually
+dark.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;outage map with district heat, filters and a date/time knob&lt;/li&gt;
+&lt;li&gt;crowd reports, active alerts and per-minute trends&lt;/li&gt;
+&lt;li&gt;7/30/90-day SAIDI, SAIFI, CAIDI and ASAI by district&lt;/li&gt;
+&lt;li&gt;PostgreSQL-backed history, with a committed snapshot fallback when the home
+server is offline&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The frontend is a Next.js static export and the API is Go. The full analytics
+stack adds Airflow, dbt, Kafka, Flink and Spark, but the public app runs from
+the home server behind a Cloudflare Tunnel.&lt;/p&gt;</description><content>&lt;p&gt;The Odisha dashboard maps planned and ongoing power outages district by
+district. Alongside the official feed, people can report an outage from their
+locality, and those reports feed a near-real-time view of what is actually
+dark.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;outage map with district heat, filters and a date/time knob&lt;/li&gt;
+&lt;li&gt;crowd reports, active alerts and per-minute trends&lt;/li&gt;
+&lt;li&gt;7/30/90-day SAIDI, SAIFI, CAIDI and ASAI by district&lt;/li&gt;
+&lt;li&gt;PostgreSQL-backed history, with a committed snapshot fallback when the home
+server is offline&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The frontend is a Next.js static export and the API is Go. The full analytics
+stack adds Airflow, dbt, Kafka, Flink and Spark, but the public app runs from
+the home server behind a Cloudflare Tunnel.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://odishablackouts.356189.xyz"&gt;Open the dashboard&lt;/a&gt; · &lt;a href="https://suryanjena.github.io/odisha-power-outage-dashboard/"&gt;GitHub Pages build&lt;/a&gt; · &lt;a href="https://github.com/SuryaNJena/odisha-power-outage-dashboard"&gt;Source on GitHub&lt;/a&gt;&lt;/p&gt;</content></item></channel></rss>

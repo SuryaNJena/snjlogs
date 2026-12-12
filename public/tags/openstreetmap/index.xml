@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Openstreetmap on SNJ Logs</title><link>https://356189.xyz/tags/openstreetmap/</link><description>Recent content in Openstreetmap on SNJ Logs</description><generator>Hugo -- gohugo.io</generator><language>en-IN</language><managingEditor>suryanj@proton.me (SNJ)</managingEditor><webMaster>suryanj@proton.me (SNJ)</webMaster><lastBuildDate>Tue, 24 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://356189.xyz/tags/openstreetmap/index.xml" rel="self" type="application/rss+xml"/><item><title>India Land Search</title><link>https://356189.xyz/projects/india-land-search/</link><pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate><author>suryanj@proton.me (SNJ)</author><guid>https://356189.xyz/projects/india-land-search/</guid><description>&lt;p&gt;India Land Search is a browser-first way to look at land records without an
+account. Start with a village, a name, a plot number or a khata number, then
+compare what the app finds with the official portal.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;village and name matching, with an Odia keypad for correcting spellings&lt;/li&gt;
+&lt;li&gt;plot info, records of rights and printable PDFs&lt;/li&gt;
+&lt;li&gt;an OpenStreetMap atlas layered with native cadastral sheets&lt;/li&gt;
+&lt;li&gt;saved workspaces and exports that stay in the browser&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Odisha is the deepest integration; Chhattisgarh, Bihar and Uttar Pradesh have
+pilot parcel lookups. The app is a static site on GitHub Pages, so live lookups
+only reach the official state services.&lt;/p&gt;</description><content>&lt;p&gt;India Land Search is a browser-first way to look at land records without an
+account. Start with a village, a name, a plot number or a khata number, then
+compare what the app finds with the official portal.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;village and name matching, with an Odia keypad for correcting spellings&lt;/li&gt;
+&lt;li&gt;plot info, records of rights and printable PDFs&lt;/li&gt;
+&lt;li&gt;an OpenStreetMap atlas layered with native cadastral sheets&lt;/li&gt;
+&lt;li&gt;saved workspaces and exports that stay in the browser&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Odisha is the deepest integration; Chhattisgarh, Bihar and Uttar Pradesh have
+pilot parcel lookups. The app is a static site on GitHub Pages, so live lookups
+only reach the official state services.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://suryanjena.github.io/india-land-search/"&gt;Open the app&lt;/a&gt; · &lt;a href="https://github.com/SuryaNJena/india-land-search"&gt;Source on GitHub&lt;/a&gt;&lt;/p&gt;</content></item></channel></rss>

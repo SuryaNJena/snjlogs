@@ -4,12 +4,36 @@
       {{ .Content }}
     </div>
   {{ end }}
+
+  {{ $contentTypeName := site.Params.contentTypeName | default "logs" }}
+  {{ $pages := where site.RegularPages "Section" $contentTypeName }}
+  {{ $paginator := .Paginate $pages }}
+
+  {{- $projectPages := where site.RegularPages "Section" "projects" -}}
+  {{- $projectCount := 3 -}}
+  {{- if isset site.Params "homeprojectscount" -}}
+    {{- $projectCount = site.Params.homeprojectscount -}}
+  {{- end -}}
+  {{- if and $projectPages (gt $projectCount 0) (eq $paginator.PageNumber 1) }}
+    <section class="home-projects" aria-labelledby="home-projects-title">
+      <div class="home-projects__head">
+        <h2 class="home-projects__title" id="home-projects-title">Projects</h2>
+        <a class="home-projects__more" href="{{ "projects/" | relLangURL }}">All projects →</a>
+      </div>
+      {{- with site.GetPage "/projects" }}
+        {{- with .Description }}
+          <p class="home-projects__intro">{{ . }}</p>
+        {{- end }}
+      {{- end }}
+      <div class="project-grid">
+        {{- range first $projectCount $projectPages }}
+          {{ partial "project_card.html" . }}
+        {{- end }}
+      </div>
+    </section>
+  {{- end }}
+
   <div class="posts">
-    {{ $contentTypeName := site.Params.contentTypeName | default "logs" }}
-
-    {{ $pages := where site.RegularPages "Section" $contentTypeName }}
-    {{ $paginator := .Paginate $pages }}
-
     {{ range $paginator.Pages }}
       <article class="post on-list">
         <h1 class="post-title">
