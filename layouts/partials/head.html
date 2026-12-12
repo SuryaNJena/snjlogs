@@ -26,7 +26,7 @@
   <!-- Theme Variables -->
   {{ $colorCss := resources.Get (printf "css/color/%s.scss" ($.Site.Params.ThemeColor | default "blue")) }}
   {{ $css := slice $colorCss $defaultStyles | resources.Concat "css/base.scss" }}
-  {{ $options := (dict "transpiler" "dartsass" "targetPath" "styles.css" "outputStyle" "compressed" "enableSourceMap" true "silenceDeprecations" (slice "import")) }}
+  {{ $options := (dict "transpiler" "dartsass" "targetPath" "styles.css" "outputStyle" "compressed" "enableSourceMap" hugo.IsDevelopment "silenceDeprecations" (slice "import")) }}
   {{ $styles := $css | css.Sass $options }}
   <link rel="stylesheet" href="{{ $styles.Permalink }}">
 {{ end }}

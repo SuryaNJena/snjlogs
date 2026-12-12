@@ -34,5 +34,5 @@ docker compose up -d --remove-orphans
 
 echo "==> health"
 curl -fsS -o /dev/null -w 'site:      http://127.0.0.1:1313 -> %{http_code}\n' http://127.0.0.1:1313/ || true
-curl -fsS -o /dev/null -w 'comments:  http://127.0.0.1:1212 -> %{http_code}\n' http://127.0.0.1:1212/ || true
+curl -fsS -o /dev/null -w 'comments:  http://127.0.0.1:1212 -> %{http_code}\n' http://127.0.0.1:1212/js/embed.min.js || true
 docker compose ps
