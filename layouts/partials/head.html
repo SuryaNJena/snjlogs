@@ -33,7 +33,7 @@
 
 <!-- Custom CSS to override theme properties (/static/style.css) -->
 {{ if (fileExists "static/style.css") -}}
-  <link rel="stylesheet" href="{{ "style.css" | absURL }}">
+  <link rel="stylesheet" href="{{ "style.css" | absURL }}?v={{ substr (sha256 (readFile "static/style.css")) 0 12 }}">
 {{- end }}
 
 <!-- Icons -->

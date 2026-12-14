@@ -4,12 +4,12 @@ locale = 'en-IN'
 theme = 're-terminal'
 
 [params]
+  fullWidthTheme = true
   [params.Author]
     name = "SNJ"
     email = "suryanj@proton.me"
   contentTypeName = "logs"
   showMenuItems = 2
-  fullWidthTheme = false
   centerTheme = true
   readingTime = true
   # number of projects shown on the home page above the logs (0 hides the section)
